@@ -1,0 +1,11 @@
+# Run latexmk from latex/ (the repo's LaTeX source folder).
+# Base resumes: aux files stay in latex/, PDFs go to ../ (repo root).
+# Tailored resumes: aux files stay in latex/tailored resumes/, PDFs go to ../tailored resumes/.
+$pdf_mode = 1;
+$aux_dir = '.';
+$out_dir = '..';
+if (grep { m{tailored\s+resumes/} } @ARGV) {
+  $aux_dir = 'tailored resumes';
+  $out_dir = '../tailored resumes';
+}
+$clean_ext = 'aux log out fls fdb_latexmk synctex.gz';
