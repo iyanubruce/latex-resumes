@@ -1,5 +1,5 @@
-# Tailored resumes in tailored resumes/: keep aux files here and send PDFs to ../pdfs/.
+# Tailored resumes in tailored resumes/: keep aux files here and send PDFs to ../latex/tailored resumes/.
 $pdf_mode = 1;
 $aux_dir = '.';
-$out_dir = '../pdfs';
+$out_dir = '../latex/tailored resumes';
 $clean_ext = 'aux log out fls fdb_latexmk synctex.gz';
