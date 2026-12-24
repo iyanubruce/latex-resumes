@@ -1,0 +1,194 @@
+%------------------------
+% Resume Template
+% Author : Iyanuoluwa Taiwo
+% Github : https://github.com/iyanuoluwa
+% License : MIT
+%------------------------
+
+\documentclass[a4paper, 20pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames, dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[pdftex]{hyperref}
+\hypersetup{colorlinks=true, urlcolor=blue, pdfborder={0 0 1},}
+\usepackage{fancyhdr}
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.530in}
+\addtolength{\evensidemargin}{-0.375in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.45in}
+\addtolength{\textheight}{1in}
+
+\urlstyle{rm}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{ \vspace{-10pt}\scshape\raggedright\large }{}{0em}{}[
+\color{black}
+\titlerule
+\vspace{-6pt}
+]
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[2]{ \item\small{ \textbf{#1}{: #2} } }
+
+\newcommand{\resumeItemWithoutTitle}[1]{ \item\small{ {\vspace{-2pt}} } }
+
+\newcommand{\resumeSubheading}[4]{
+\vspace{-1pt}
+\item[]
+\begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+	\textbf{#1} & #2          \\
+	\textit{#3} & \textit{#4} \\
+\end{tabular*}
+\vspace{1pt}
+}
+
+\newcommand{\resumeJobHeading}[4]{ % {JobTitle}{Location}{Dates}{Company}
+\vspace{4pt}
+\item[]
+\begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+	\textbf{#1} & \textit{#3} \\
+	\textbf{#4} & \textit{#2} \\
+\end{tabular*}
+\vspace{0pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{ % {Project Name}{Date}
+\vspace{0pt}
+\item[]
+\begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+	\textbf{#1} & \textit{#2} \\
+\end{tabular*}
+\vspace{0pt}
+}
+
+\newcommand{\resumeSubItem}[2]{\resumeItem{#1}{#2}
+\vspace{-5pt}}
+
+\renewcommand{\labelitemii}{$\bullet$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=*,topsep=4pt]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[topsep=0pt,itemsep=0pt,parsep=0pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}}
+
+%-----------------------------
+%%%%%%  CV STARTS HERE  %%%%%%
+
+\begin{document}
+	%----------HEADING-----------------
+	\begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+		\textbf{{\LARGE Iyanuoluwa I. Taiwo}}                                                                                & Email: \href{mailto:iyanuoluwa938@gmail.com}{iyanuoluwa938@gmail.com} \\
+		LinkedIn: \href{https://www.linkedin.com/in/iyanuoluwa-taiwo-540823333/}{linkedin.com/in/iyanuoluwa-taiwo-540823333} & Mobile:~~~+234-813-369-3469                                           \\
+		Github: \href{https://www.github.com/iyanubruce}{~~github.com/iyanubruce}                                            & Lagos, NG (Remote-ready, UTC+1)                                      \\
+	\end{tabular*}
+	\vspace{3pt}
+
+	%-----------PROFESSIONAL SUMMARY-----------------
+	\section{Professional Summary}
+	Technical Support Specialist with 5+ years of experience investigating complex SaaS and
+	fintech platform issues for enterprise customers and developers. Strong in SQL, REST APIs,
+	JSON/HTTP troubleshooting, log and error analysis (Sentry, Grafana, Prometheus, Datadog,
+	PagerDuty), and reading application code to trace expected vs. actual behavior. Skilled at
+	triaging a high volume of concurrent tickets by urgency and impact, writing clear
+	evidence-backed escalations, and explaining technical concepts to developers and
+	non-technical users. Built knowledge bases, runbooks, and triage workflows that reduced
+	onboarding time by 40\%, recurring tickets by 25\%, and resolution time from 48 hours to under
+	12 hours. Comfortable with ambiguity, systematic debugging, and quickly learning new tools
+	and domains; eager to apply this experience to EMR/clinical workflows and FHIR-based
+	integrations.
+
+	\vspace{4pt}
+	\section{Skills Summary}
+	\resumeSubHeadingListStart
+	\resumeSubItem{Support \& Process}{Helpdesk Support (email, chat, Slack, calls), Ticket Triage \& Prioritization, Escalation \& Evidence-Backed Write-Ups, Root-Cause Analysis, Knowledge Base \& Runbooks, Onboarding \& Configuration, SSO/Account Setup, Customer Communication, Project Management}
+	\resumeSubItem{Technical}{SQL (PostgreSQL, SQLite, MySQL), REST APIs, JSON, HTTP Status Codes, GraphQL, API Testing (Postman, cURL, OpenAPI/Swagger), Log \& Error Analysis (Sentry, Grafana, Prometheus, Datadog, PagerDuty), Python, Bash, TypeScript/JavaScript, React, Node.js}
+	\resumeSubItem{Platforms \& Tools}{Linux, AWS, Azure, Docker, CI/CD, Ticketing (Zendesk/Intercom/Jira), SSO (Google Workspace, Azure AD), Confluence/Notion}
+	\resumeSubItem{Soft Skills}{Written Communication, Analytical Problem-Solving, Ownership, Attention to Detail, Fast Learner, Remote Collaboration}
+	\resumeSubHeadingListEnd
+
+	\vspace{4pt}
+	\section{Experience}
+	\resumeSubHeadingListStart
+	\resumeJobHeading{Technical Support Engineer}{Lagos, NG}{Oct 2024 - Present}{Taja}
+	\resumeItemListStart
+	\resumeItem{Enterprise Customer Support}{Triaged incoming tickets via email, chat, Slack, and calls from enterprise partners integrating payment and identity-verification APIs; managed multiple concurrent issues and prioritized by urgency and impact.}
+	\resumeItem{API \& Log Investigation}{Diagnosed API, webhook, and connectivity failures using logs, error traces, and API tests; identified failing payment/identity providers and routed requests to backup providers via automatic failover to minimize downtime.}
+	\resumeItem{Monitoring \& Escalation}{Monitored production systems with Sentry, Grafana, and PagerDuty; investigated errors, escalated with evidence-backed write-ups, and partnered with Engineering on fixes.}
+	\resumeItem{Documentation}{Authored root-cause analyses, troubleshooting steps, and knowledge-base runbooks that cut repeat tickets and improved support-team resolution speed.}
+	\resumeItemListEnd
+
+	\resumeJobHeading{Technical Support Engineer}{Lagos, NG}{Oct 2025 - May 2026}{Kite}
+	\resumeItemListStart
+	\resumeItem{Code-Level Troubleshooting}{Debugged cross-platform application issues reported by users, investigating state management and real-time synchronization failures against backend APIs; traced code and logs to identify likely causes and guided users through fixes.}
+	\resumeItem{API Testing \& QA}{Introduced automated regression testing across critical payment flows, verifying APIs and cutting production bug escapes by over 50\% in the first quarter.}
+	\resumeItem{Documentation \& Collaboration}{Developed developer-focused troubleshooting guides and documentation; worked with support, ops, and engineering to reproduce, diagnose, and ship fixes while maintaining 99.9\% uptime.}
+	\resumeItemListEnd
+
+	\resumeJobHeading{Technical Support Engineer}{Lagos, NG}{May 2023 - Nov 2024}{LocalRamp}
+	\resumeItemListStart
+	\resumeItem{SQL, Logs \& API Debugging}{Supported 300+ enterprise integrations end-to-end; used SQL and log/error-trace analysis to investigate API connectivity, webhook delivery, and payment-processing issues and identify data discrepancies.}
+	\resumeItem{Triage \& Escalation}{Established severity-based triage and escalation, managing concurrent tickets and reducing average resolution time from 48 hours to under 12 hours.}
+	\resumeItem{Knowledge Base \& Onboarding}{Authored API documentation, integration guides, and troubleshooting runbooks (onboarding time $-40\%$, recurring tickets $-25\%$); helped customers configure SSO (Google Workspace, Azure AD) and AWS/Azure integrations.}
+	\resumeItem{Product Feedback}{Built a real-time analytics dashboard and embeddable widget adopted by 300+ enterprise clients, contributing to an 18\% retention improvement through proactive issue identification.}
+	\resumeItemListEnd
+
+	\resumeJobHeading{Technical Support Engineer}{Lagos, NG}{Jan 2022 - Nov 2024}{payouts.cash}
+	\resumeItemListStart
+	\resumeItem{SQL \& Log Investigation}{Investigated failed transactions, webhook delivery, and settlement issues by tracing requests through logs, SQL, and API calls to root cause; resolved order failures, bank-detail errors, delayed payouts, and account-access issues.}
+	\resumeItem{API \& Integration Support}{Assisted merchants using payment links and API integrations, debugging authentication, callback URLs, HTTP status codes, and JSON payloads to get them live quickly.}
+	\resumeItem{Code-Level Debugging}{Leveraged frontend/backend knowledge to reproduce bugs, verify fixes, and patch UI/config issues directly; authored FAQs and internal troubleshooting runbooks that reduced repeat tickets.}
+	\resumeItemListEnd
+	\resumeSubHeadingListEnd
+
+	%-----------PROJECTS-----------------
+	\vspace{2pt}
+	\section{Projects}
+	\resumeSubHeadingListStart
+	\resumeProjectHeading{Synapse (TypeScript, Express, MongoDB, Redis)}{2025}
+	\resumeItemListStart
+	\item\small{Architected a multi-tenant payment API integrating 3+ providers via adapter pattern for virtual accounts, KYC, and cross-border payouts; implemented async processing with RabbitMQ/Bull and secured with JWT, rate limiting, and structured logging.}
+	\resumeItemListEnd
+	\resumeProjectHeading{OBS Studio AI Support Knowledge Base \& Deflection Bot (\href{https://github.com/iyanubruce/ai-kb-deflection-bot}{GitHub})}{2026}
+	\resumeItemListStart
+	\item\small{Authored 15 retrieval-ready OBS Studio troubleshooting articles using a consistent Symptom, Likely Cause, Step-by-Step Fix, Verification, and Tier 2/3 Escalation structure; published docs at \href{https://iyanu-industries.gitbook.io/iyanu-industries-docs}{OBS Studio Support Docs}.}
+	\item\small{Configured a grounded Botpress Viber deflection bot over the KB with article citations, clarifying questions, and refusal/escalation guardrails; live demo at \href{https://vdk-viber-runtime-prod.bot.botpress.host/edge/?botId=cab25aca-0825-4cff-9c56-3ee4f388e12a}{OBS Support Deflector}.}
+	\item\small{Scored a 26-case synthetic test set at 26/26 behavior accuracy, 16/16 fully grounded in-scope answers, and 9/9 correct escalation/refusal/safety handling after prompt iteration.}
+	\resumeItemListEnd
+	\resumeProjectHeading{API \& Webhook Troubleshooting Sandbox (\href{https://github.com/iyanubruce/api-webhook-troubleshooting-sandbox}{GitHub})}{2026}
+	\resumeItemListStart
+	\item\small{Built a reproducible \href{https://github.com/iyanubruce/api-webhook-troubleshooting-sandbox/blob/main/postman/api-webhook-troubleshooting.postman_collection.json}{Postman collection} and live-evidence repo simulating 401 (expired API key), 400 (malformed JSON), and 429 (rate limiting) against JSONPlaceholder, httpbin, and Postman Echo; documented header/log root-cause analysis and automated Postman assertions.}
+	\item\small{Added a webhook reliability scenario covering HMAC-SHA256 raw-body signature verification, timestamp tolerance, \texttt{200 OK} false positives, and idempotent redelivery, plus a status-code playbook and client-ready resolution email templates.}
+	\resumeItemListEnd
+	\resumeProjectHeading{Support Metrics \& Bug Trend SQL Dashboard (\href{https://github.com/iyanubruce/support-metrics-bug-trend-dashboard}{GitHub})}{2026}
+	\resumeItemListStart
+	\item\small{Analyzed 100,000 technical IT support tickets in SQLite/PostgreSQL; wrote six SQL analyses covering FRT (avg/median/P90/SLA attainment), CSAT by issue type and product area, recurring bug tags, monthly trends, and a Bug Priority Index.}
+	\item\small{Built a Looker Studio-ready reporting package and \href{https://github.com/iyanubruce/support-metrics-bug-trend-dashboard/blob/main/looker_studio/dashboard-preview.html}{interactive HTML dashboard} plus a \href{https://github.com/iyanubruce/support-metrics-bug-trend-dashboard/blob/main/brief/Monthly-Product-Feedback-Brief.md}{one-page Monthly Product Feedback Brief} ranking the top 3 bug clusters for Engineering; documented methodology and modeled-FRT limitations.}
+	\resumeItemListEnd
+	\resumeSubHeadingListEnd
+
+	\vspace{2pt}
+	%-----------EDUCATION-----------------
+	\section{Education}
+	\resumeSubHeadingListStart \resumeSubheading
+	{Alex Ekwuememe Federal University, Ebonyi State, Abakaliki}{Ebonyi, Nigeria}
+	{Bachelor of Science - Computer Science; GPA: 3.5}{}
+	\resumeSubHeadingListEnd
+\end{document}
