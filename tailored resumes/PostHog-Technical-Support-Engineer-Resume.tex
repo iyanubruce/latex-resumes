@@ -1,0 +1,160 @@
+%------------------------
+% Resume Template
+% Author : Iyanuoluwa Taiwo
+% Github : https://github.com/iyanuoluwa
+% License : MIT
+%------------------------
+
+\documentclass[a4paper, 20pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames, dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[pdftex]{hyperref}
+\hypersetup{colorlinks=true, urlcolor=blue, pdfborder={0 0 1},}
+\usepackage{fancyhdr}
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.530in}
+\addtolength{\evensidemargin}{-0.375in}
+\addtolength{\textwidth}{0.85in}
+\addtolength{\topmargin}{-.55in}
+\addtolength{\textheight}{1.18in}
+
+\urlstyle{rm}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{ \vspace{-10pt}\scshape\raggedright\large }{}{0em}{}[
+\color{black}
+\titlerule
+\vspace{-6pt}
+]
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[2]{ \item\small{ \textbf{#1}{: #2} } }
+
+\newcommand{\resumeItemWithoutTitle}[1]{ \item\small{ {\vspace{-2pt}} } }
+
+\newcommand{\resumeSubheading}[4]{
+\vspace{-1pt}
+\item[]
+\begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+	\textbf{#1} & #2          \\
+	\textit{#3} & \textit{#4} \\
+\end{tabular*}
+\vspace{1pt}
+}
+
+\newcommand{\resumeJobHeading}[4]{ % {JobTitle}{Location}{Dates}{Company}
+\vspace{3pt}
+\item[]
+\begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+	\textbf{#1} & \textit{#3} \\
+	\textbf{#4} & \textit{#2} \\
+\end{tabular*}
+\vspace{0pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{ % {Project Name}{Date}
+\vspace{0pt}
+\item[]
+\begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+	\textbf{#1} & \textit{#2} \\
+\end{tabular*}
+\vspace{0pt}
+}
+
+\newcommand{\resumeSubItem}[2]{\resumeItem{#1}{#2}
+\vspace{-5pt}}
+
+\renewcommand{\labelitemii}{$\bullet$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=*,topsep=3pt]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[topsep=0pt,itemsep=0pt,parsep=0pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}}
+
+%-----------------------------
+%%%%%%  CV STARTS HERE  %%%%%%
+
+\begin{document}
+	%----------HEADING-----------------
+	\begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+		\textbf{{\LARGE Iyanuoluwa I. Taiwo}}                                                                                & Email: \href{mailto:iyanuoluwa938@gmail.com}{iyanuoluwa938@gmail.com} \\
+		LinkedIn: \href{https://www.linkedin.com/in/iyanuoluwa-taiwo-540823333/}{linkedin.com/in/iyanuoluwa-taiwo-540823333} & Mobile:~~~+234-813-369-3469                                           \\
+		Github: \href{https://www.github.com/iyanubruce}{~~github.com/iyanubruce}                                            & Lagos, NG (UTC+1)                                                     \\
+	\end{tabular*}
+	\vspace{3pt}
+
+	%-----------PROFESSIONAL SUMMARY-----------------
+	\section{Professional Summary}
+	Technical Support Engineer and software engineer with 5+ years helping SaaS and fintech
+	customers and developers solve hard problems. I own tickets end-to-end across cases, email,
+	chat, and shared Slack channels; debug unfamiliar systems; ship fixes to code and docs; and
+	write clear, concise answers. Experienced with analytics and observability tools similar to
+	PostHog at LocalRamp. Fluent in TypeScript, Python, JavaScript, and SQL; comfortable with
+	async remote work and busy queues.
+
+	\vspace{4pt}
+	\section{Skills Summary}
+	\resumeSubHeadingListStart
+	\resumeSubItem{Support}{End-to-End Ticket Ownership, Email/Chat/Slack Support, Shared Slack Channels, Clear Concise Writing, Prioritization, SLAs, Knowledge Base, Runbooks}
+	\resumeSubItem{Analytics \& Observability}{Product analytics, event tracking, error monitoring, session insights/replay, feature flags, experiments, dashboards, SQL insights/data warehouse, ClickHouse analytics}
+	\resumeSubItem{Programming}{TypeScript, JavaScript, Python, SQL, Bash, React, Next.js, Node.js}
+	\resumeSubItem{Systems \& Debugging}{Debugging unfamiliar code/systems, logs/error traces, APIs/webhooks, PostgreSQL, TimescaleDB, MySQL, MongoDB, Redis, RabbitMQ/Bull, Linux, AWS, Azure, Docker, CI/CD, Sentry, Grafana, Prometheus}
+	\resumeSubHeadingListEnd
+
+	\vspace{4pt}
+	\section{Experience}
+	\resumeSubHeadingListStart
+	\resumeJobHeading{Technical Support Engineer}{Lagos, NG}{Oct 2024 - Present}{Taja}
+	\resumeItemListStart
+	\resumeItem{Ticket Ownership}{Owned customer/partner tickets end-to-end via email, chat, and ticketing, debugging API connectivity, webhooks, and auth issues with clear customer updates.}
+	\resumeItem{Debugging \& Code Fixes}{Debugged production issues via logs/error traces, worked with Engineering/Product on fixes, and maintained monitoring/triage workflows (Sentry, Grafana, Prometheus) and runbooks.}
+	\resumeItemListEnd
+
+	\resumeJobHeading{Technical Support Engineer}{Lagos, NG}{Oct 2025 - May 2026}{Kite}
+	\resumeItemListStart
+	\resumeItem{Unfamiliar Systems \& Reliability}{Debugged unfamiliar cross-platform issues via logs/error traces, shipped regression tests and fixes cutting bugs 50\%+, supported RabbitMQ/Bull pipelines, and maintained 99.9\% uptime.}
+	\resumeItemListEnd
+
+	\resumeJobHeading{Technical Support Engineer}{Lagos, NG}{May 2023 - Nov 2024}{LocalRamp}
+	\resumeItemListStart
+	\resumeItem{Customer Support}{Owned front-line tickets for 300+ enterprise customers across cases, email, chat, Slack, and calls; prioritized a busy queue and kept customers updated end-to-end.}
+	\resumeItem{Analytics \& Observability Support}{Helped customers using PostHog-like tools: product analytics, event tracking, error monitoring, session insights, feature flags/experiments, dashboards, and SQL insights/data warehouse.}
+	\resumeItem{ClickHouse \& SQL}{Used ClickHouse for analytics management; wrote complex SQL across ClickHouse, PostgreSQL, and TimescaleDB, investigating slow queries and data inconsistencies.}
+	\resumeItem{Shipping Fixes \& Docs}{Built a real-time analytics dashboard/widget used by 300+ clients (+18\% retention); authored KB articles, guides, and runbooks (onboarding -40\%, tickets -25\%) and built severity triage (48h to <12h).}
+	\resumeItem{Engineering Collaboration}{Partnered with Engineering/Product/GTM on escalated bugs, pre/post-sales questions, and POCs; reproduced issues, shared context, and mentored colleagues.}
+	\resumeItemListEnd
+
+	\resumeJobHeading{Technical Support Engineer}{Lagos, NG}{Jan 2022 - Nov 2024}{payouts.cash}
+	\resumeItemListStart
+	\resumeItem{Customer Support}{Provided email, chat, and ticketing support for a payments platform, owning transaction, API, webhook, and account issues to resolution.}
+	\resumeItem{SQL \& Logs}{Wrote SQL and analyzed logs/error traces to investigate failed transactions, settlements, and data discrepancies with Engineering to ship fixes.}
+	\resumeItem{Build \& Fix}{Used full-stack knowledge to reproduce bugs, verify/patch UI/config issues; authored FAQs and runbooks reducing repeat tickets.}
+	\resumeItemListEnd
+	\resumeSubHeadingListEnd
+
+	%-----------EDUCATION-----------------
+	\vspace{2pt}
+	\section{~~Education}
+	\resumeSubHeadingListStart \resumeSubheading
+	{Alex Ekwuememe Federal University, Ebonyi State, Abakaliki}{Ebonyi, Nigeria}
+	{Bachelor of Science - Computer Science; GPA: 3.5}{}
+	\resumeSubHeadingListEnd
+\end{document}

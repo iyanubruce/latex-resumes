@@ -1,0 +1,33 @@
+Iyanuoluwa I. Taiwo
+Lagos, Nigeria (UTC+1) | +234-813-369-3469 | iyanuoluwa938@gmail.com
+linkedin.com/in/iyanuoluwa-taiwo-540823333 | github.com/iyanubruce
+
+Dear PostHog Hiring Team,
+
+I am applying for the Technical Support Engineer role. I am an engineer who happens to do
+support: I like owning a tricky ticket from first reply through root cause, and I like
+shipping the fix when I find one. PostHog's approach to support, public-by-default work, and
+giving engineers real ownership is exactly the environment where I do my best work.
+
+At LocalRamp, I owned front-line support for 300+ enterprise customers across cases, email,
+chat, shared Slack channels, and calls. I supported customers using analytics and observability
+tools similar to PostHog, including product analytics, event tracking, error monitoring,
+session insights, feature flags, experiments, dashboards, and SQL insights. I used ClickHouse
+for analytics management, wrote SQL to investigate slow queries and data inconsistencies, and
+worked directly with Engineering when issues needed a code fix.
+
+I also ship fixes myself. At LocalRamp I built a real-time analytics dashboard and embeddable
+widget used by 300+ clients, and authored knowledge base articles, guides, and runbooks that
+cut onboarding time by 40% and recurring tickets by 25%. At Kite I debugged unfamiliar
+cross-platform issues using logs and error traces and shipped regression tests and fixes that
+cut bugs by 50%+. At Taja I worked across engineering and product on escalated issues and
+improved support workflows and documentation. I write clearly, ask for help in public
+channels, and use AI as a tool to test and learn faster, not to paste generic answers to
+customers.
+
+I work well async and remotely, and I am based in Lagos (UTC+1), which gives me strong overlap
+with both EU and US teams. I would love to help PostHog customers get unstuck and help make
+support part of why they choose PostHog.
+
+Sincerely,
+Iyanuoluwa I. Taiwo

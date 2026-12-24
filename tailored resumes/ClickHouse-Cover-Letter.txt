@@ -1,0 +1,35 @@
+Iyanuoluwa I. Taiwo
+Lagos, Nigeria (UTC+1 / EMEA) | +234-813-369-3469 | iyanuoluwa938@gmail.com
+linkedin.com/in/iyanuoluwa-taiwo-540823333 | github.com/iyanubruce
+
+Dear ClickHouse Hiring Team,
+
+I am excited to apply for the Technical Support Engineer - EMEA role. With 5+ years of
+customer-facing technical support and engineering experience across SaaS and fintech, I have
+spent my career doing the work this role requires: helping customers and developers resolve
+complex technical issues across ticketing systems, email, chat, Slack, and live calls while
+meeting SLAs.
+
+At LocalRamp, I owned front-line support for 300+ enterprise customers while troubleshooting
+cloud deployments, APIs, and event-driven data pipelines. I used ClickHouse for analytics
+management, writing analytical SQL, investigating slow queries and data inconsistencies, and
+helping teams get reliable insights from their data. I also worked with PostgreSQL and
+TimescaleDB, analyzed logs and error traces, and reproduced bugs with Engineering. I authored
+knowledge base articles, guides, and runbooks that reduced onboarding time by 40% and
+recurring tickets by 25%, and built a severity-based triage process that cut resolution time
+from 48 hours to under 12 hours. Earlier, at payouts.cash, I supported merchants and customers
+through payment, API, webhook, and data issues to root cause.
+
+Beyond hands-on troubleshooting, I enjoy the collaboration side of support. At Taja and Kite I
+worked with Engineering and Product on escalated issues, maintained monitoring and triage
+workflows using Sentry, Grafana, and Prometheus, and helped customers with AWS/Azure
+deployments and SSO. I am comfortable in distributed, global teams, available for on-call
+coverage, and based in Lagos (UTC+1) within EMEA.
+
+My ClickHouse and SQL analytics experience, combined with my distributed systems background,
+gives me a strong foundation for helping ClickHouse users with both ClickHouse Cloud and
+open-source ClickHouse. I would welcome the opportunity to discuss how I can help ClickHouse
+deliver excellent support to its growing user base.
+
+Sincerely,
+Iyanuoluwa I. Taiwo
